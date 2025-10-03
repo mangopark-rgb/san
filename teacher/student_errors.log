@@ -1,0 +1,40 @@
+[2025-09-29 00:24:15] Add Student Error
+Data: Array
+(
+    [error] => There is no active transaction
+    [file] => C:\xampp\htdocs\San Agustin\teacher\add_student.php
+    [line] => 200
+    [trace] => #0 C:\xampp\htdocs\San Agustin\teacher\add_student.php(200): PDO->rollBack()
+#1 {main}
+    [post_data] => Array
+        (
+            [first_name] => Daniel James
+            [last_name] => Aguilar
+            [student_id] => S-125
+            [class_id] => 1
+            [email] => danieljames@gmail.com
+            [contact_number] => 09636219345
+        )
+
+)
+
+[2025-09-29 00:24:21] Add Student Error
+Data: Array
+(
+    [error] => There is no active transaction
+    [file] => C:\xampp\htdocs\San Agustin\teacher\add_student.php
+    [line] => 200
+    [trace] => #0 C:\xampp\htdocs\San Agustin\teacher\add_student.php(200): PDO->rollBack()
+#1 {main}
+    [post_data] => Array
+        (
+            [first_name] => Daniel James
+            [last_name] => Aguilar
+            [student_id] => S-125
+            [class_id] => 1
+            [email] => danieljames@gmail.com
+            [contact_number] => 09636219345
+        )
+
+)
+

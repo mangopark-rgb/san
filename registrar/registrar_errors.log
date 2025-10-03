@@ -1,0 +1,26 @@
+[2025-10-01 03:57:17] Exception in student enrollment: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'dd' for key 'username'
+Data: Array
+(
+    [trace] => #0 C:\xampp\htdocs\San Agustin\registrar\add_student.php(150): PDOStatement->execute(Array)
+#1 {main}
+    [post_data] => Array
+        (
+            [first_name] => dwdwdwdw
+            [last_name] => dwdwdwd
+            [middle_name] => wdwdwdwdwdw
+            [birthdate] => 2025-09-30
+            [gender] => Male
+            [email] => dwdwdwdw.d@sanagustines.edu.ph
+            [phone] => (123) 456-7879
+            [address] => qsqsq
+            [parent_name] => sqsqsqsq
+            [parent_contact] => (441) 717-1717
+            [username] => dd
+            [password] => password123
+            [confirm_password] => password123
+            [grade_level] => 3
+            [school_year] => 2025-2026
+        )
+
+)
+
